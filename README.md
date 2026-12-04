@@ -14,6 +14,8 @@ If file `${HOME}/.dir_colors` exists, then its configuration will be set using
 
 If [`lsd`] (LSDeluxe) is available, it will be aliased to `ls`.
 
+If [`bfs`] is available, it will be aliased to `find`.
+
 Aliases
 -------
 
@@ -52,3 +54,4 @@ Functions
     The default parameters are equivalent to `mkpw 32 0-9A-Za-z`.
 
 [`lsd`]: https://github.com/lsd-rs/lsd
+[`bfs`]: https://github.com/tavianator/bfs

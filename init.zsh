@@ -68,7 +68,7 @@ fi
 # ls GNU vs. BSD
 #
 
-if whence dircolors >/dev/null && ls --version &>/dev/null; then
+if whence dircolors >/dev/null && \ls --version &>/dev/null; then
   # GNU
 
   # ls aliases
@@ -117,6 +117,19 @@ if (( ${+commands[lsd]} )); then
 else
   alias lr='ll -R'        # long format, recursive
   alias lc='lt -c'        # long format, newest status change (ctime) last, not supported by lsd
+fi
+
+
+#
+# find
+#
+
+if (( ${+commands[bfs]} )); then
+  if \find --version &>/dev/null; then
+    alias find='bfs -S dfs -regextype findutils-default' #GNU
+  else
+    alias find='bfs -S dfs'                              #BSD
+  fi
 fi
 
 
